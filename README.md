@@ -62,6 +62,10 @@ By default, Vite will serve the frontend on a port like `5173`.
 
 Visit the Vite URL shown in the terminal, then enter a username to join the shared editor.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and pull request guidance.
+
 ## Notes
 
 - The frontend uses Yjs and `y-socket.io` to synchronize the Monaco editor content.
@@ -81,4 +85,3 @@ Visit the Vite URL shown in the terminal, then enter a username to join the shar
 - `npm run build` - build the frontend for production
 - `npm run preview` - preview the production build
 - `npm run lint` - run ESLint on the frontend source
-
